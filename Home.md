@@ -8,3 +8,4 @@ issues are created and milestones and estimates are added in it and screen shots
 ![](https://github.com/lakshmic6/lakshmi/blob/master/documentation/Lab1/Hospital%20management.png?raw=true)
 ![](https://github.com/lakshmic6/lakshmi/blob/master/documentation/Lab1/increment%201.JPG?raw=true)
 ![](https://github.com/lakshmic6/lakshmi/blob/master/documentation/Lab1/increment%202.JPG?raw=true)
+![](https://github.com/lakshmic6/lakshmi/blob/master/documentation/Lab1/increment%203.JPG?raw=true)
