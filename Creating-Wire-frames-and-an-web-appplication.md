@@ -66,6 +66,13 @@ IT is the local host which is created for the login page
 
 Fig 11:local host for the login page.
 
+Task 3: Check the Quality of Code in JSLint
+
+Java Script Codes are injected into JSLint website for analyzing the quality of the code. The screenshots are provided below. 
+
+
+
+
 
 
 
