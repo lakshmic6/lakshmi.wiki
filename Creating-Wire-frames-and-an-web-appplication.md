@@ -70,7 +70,7 @@ Task 3: Check the Quality of Code in JSLint
 
 Java Script Codes are injected into JSLint website for analyzing the quality of the code. The screenshots are provided below. 
 
-https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/js%20lint%20function%20report.png?raw=true
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/js%20lint%20function%20report.png?raw=true)
 
 Fig 12: Warnings displayed for login page javascript in JSLint.
 
