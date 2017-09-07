@@ -23,7 +23,6 @@ Main page created displaying audio and video formats to go to home page.
 
 Home Page created displaying traffic directions between two cities using Google API's.
 
-
 Webpages are created for Login Page, Registration Page and Main Page and home page using the Webstrom Software. For each page .html, .js and .css files are created. 
 
 The start page shows the header as welcome hello and there we can go to sign up if we are first user or else if we are already an user we can login directly.
@@ -43,15 +42,30 @@ Then directly the page goes to login page were user name and password are used t
 
 Fig 7:Login page of the website.
 
-Main pages contains the audio and video files were are logged directly into the home page.
+Main pages contains the audio and video files all are used to login them directly into the home page.
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/Main%20page.png?raw=true)
 
-Fig 8:Main page of the website were we are using audio and video files to go to home page.
+Fig 8:Main page of the website contains the audio and video files to go to home page.
+
+Home page conatins the traffic directions for two cities.
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/Home%20page.png?raw=true)
 
 Fig 9:Home page of the website
+
+It is the local host which is created for the register page
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/registration-local%20host.png?raw=true)
+
+Fig 10:local host for the register page.
+
+IT is the local host which is created for the login page
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/login-%20local%20host.png?raw=true)
+
+Fig 11:local host for the login page.
+
 
 
 
