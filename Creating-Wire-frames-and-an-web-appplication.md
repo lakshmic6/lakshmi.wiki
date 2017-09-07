@@ -15,4 +15,5 @@ Task 2: Create 3 Web Pages.
 Registration Page to create a Account for a User.
 Login Page to get User Credentials.
 Home Page created displaying Directions and Weather between two Cities using Google API's.
+
 Webpages are created for Login Page, Registration Page and Main Page and home page using the Webstrom Software. For each page .html, .js and .css files are created. 
