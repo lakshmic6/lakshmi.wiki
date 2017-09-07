@@ -1,6 +1,7 @@
 Task 1: Create Wireframes for Website Pages.
 Wireframes are created using Creately.com using the wireframes & UI mockups. The wireframes include Login page, Registration page and the Home page for the website. 
 
+
 Fig:1 Wireframe for the Login page of the website
  
 fig:2 wireframe for the Registration page of the website
