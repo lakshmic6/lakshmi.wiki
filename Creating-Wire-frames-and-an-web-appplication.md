@@ -9,3 +9,5 @@ Fig 2. Wireframe for Registration Page of the Website.
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/wireframe%20Main%20page.JPG?raw=true)
 Fig 3.Wire frame for main page of the website.
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/wireframe%20home%20page.png?raw=true)
+Fig 4:Wire frame for Home page of the website.
