@@ -82,9 +82,17 @@ Fig 13: function report for the login page Javascript of jslint.
 
 Fig 14:Code Analysis of Home Page JavaScript code in JSLint.
 
+Task 4: Create Repository in GitHub.
 
+Source is dumped into the Source code folder.
 
+Screenshots are given in Documentation folder.
 
+Detailed Report of the Assignment is given in Wiki Page
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/new%20repository.png?raw=true)
+
+fig 15:New repository for lab2 assignment.
 
 
 
