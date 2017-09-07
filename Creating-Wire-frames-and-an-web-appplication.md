@@ -26,6 +26,35 @@ Home Page created displaying traffic directions between two cities using Google 
 
 Webpages are created for Login Page, Registration Page and Main Page and home page using the Webstrom Software. For each page .html, .js and .css files are created. 
 
+The start page shows the header as welcome hello and there we can go to sign up if we are first user or else if we are already an user we can login directly.
+
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/start.png?raw=true)
 
-Fig 5:start page of the website
+Fig 5:start page of the website.
+
+Next the page goes to Registration pages if the user is an first one so it contains the total details of the user like first and last name and mobile number and as well as all security details.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/registartion%20image.png?raw=true)
+
+Fig 6:Registration page of the website using webstorm software.
+
+Then directly the page goes to login page were user name and password are used to login.
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/login%20page.png?raw=true)
+
+Fig 7:Login page of the website.
+
+Main pages contains the audio and video files were are logged directly into the home page.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/Main%20page.png?raw=true)
+
+Fig 8:Main page of the website were we are using audio and video files to go to home page.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%202/documentation/Home%20page.png?raw=true)
+
+Fig 9:Home page of the website
+
+
+
+
+
+
