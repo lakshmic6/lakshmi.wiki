@@ -60,4 +60,28 @@ In this page when i entered chubby cheeks rhyme it shows me the rhyme.
 Img 8:video search and displaying chubby cheeks rhyme.
 
 displaying playing rhyme chubby cheeks.
+
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/youtube%20video.png?raw=true)
+
+Img 9:playing video chubby cheeks.
+
+**LANGUAGE TRANSLATOR**
+
+The same keyword chubby cheeks when entered in english that is displayed in the another language that is in Hindi using the translator.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/hindi.png?raw=true)
+Img 10: chubby cheeks translating into hindi language.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/telugu.png?raw=true)
+img 11: chubby cheeks translating into telugu language.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/spanish.png?raw=true)
+img 12: chubby cheeks translating into spanish language.
+
+
+
+
+
+
+
+
