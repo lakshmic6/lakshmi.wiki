@@ -47,8 +47,17 @@ Img 6:Ouath login for Email page.
 
 **TASK 3: Client Side Mash Up**
 
+Mash up is combination of two ones they are both youtube video search and transaltor which means the search keyword is translated into the another languages like hindi,assame,spansih and teluguetc.,the name which i have given to this page is welcome page.
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/welcome.png?raw=true)
 
+Img 7:Welcome page containing both youtube search and translate.
 
+In this page when i entered chubby cheeks rhyme it shows me the rhyme.
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/youtube%20search.png?raw=true)
 
+Img 8:video search and displaying chubby cheeks rhyme.
+
+displaying playing rhyme chubby cheeks.
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/youtube%20video.png?raw=true)
