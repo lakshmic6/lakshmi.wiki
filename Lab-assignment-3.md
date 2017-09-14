@@ -78,7 +78,7 @@ img 11: chubby cheeks translating into telugu language.
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/spanish.png?raw=true)
 img 12: chubby cheeks translating into spanish language.
 
-LOCAL HOST CREATION FOR LOGIN AND REGISTER PAGE
+**LOCAL HOST CREATION FOR LOGIN AND REGISTER PAGE**
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/loginpage%20local%20host.png?raw=true)
 Img 13: showing local host for login page.
