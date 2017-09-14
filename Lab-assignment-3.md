@@ -78,6 +78,67 @@ img 11: chubby cheeks translating into telugu language.
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/spanish.png?raw=true)
 img 12: chubby cheeks translating into spanish language.
 
+LOCAL HOST CREATION FOR LOGIN AND REGISTER PAGE
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/loginpage%20local%20host.png?raw=true)
+Img 13: showing local host for login page.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/registration-local%20host.png?raw=true)
+
+Img 14: showing local host for register page.
+
+**TASK 4: Code Quality Analysis Using JSLint**
+
+The java script is copy pasted into the jslint.com to quality check the code for the Web Application. 
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/jslint%20(1).png?raw=true)
+
+Img 15: Code quality analysis for gmail login page.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/jslint%20(2).png?raw=true)
+
+Img 16:function report for gmail page.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
