@@ -6,14 +6,15 @@ User Interface are displayed in Wireframes. The tool used for creating Wireframe
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/wireframe%20LoginPage.png?raw=true)
 
+img1: wireframe page for login
 
-**TASK 2: Create OAuth Login and Registration**
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/Wireframe_RegistrationPage.png?raw=true)
 
-Login Page:
-OAuth Login are created using the Google Mail and Facebook API’s. The authorization details the account namely username and password to Login into the website. The website displays the Client Mash Up’s. 
+img2: wireframe image for Registration page
 
-Register page:
-If there is no facebook or gmail account then user can Register here and then directly sign in in the login page.
+This is wireframe page for search machine wchich directly displays the video and the same way the keyword is translated into the another languages for example hindi language.
 
-Gmail Login:
-In order to Login into the account using Google Mail, the user credentials namely username and password are entered. 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/wireframe%20home.png?raw=true)
+
+
+
