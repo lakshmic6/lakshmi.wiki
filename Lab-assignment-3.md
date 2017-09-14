@@ -93,17 +93,27 @@ The java script is copy pasted into the jslint.com to quality check the code for
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/jslint%20(1).png?raw=true)
 
-Img 15: Code quality analysis for gmail login page.
+Img 15: Code quality analysis for gmail login page using jslint.
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/jslint%20(2).png?raw=true)
 
-Img 16:function report for gmail page.
+Img 16:function report for gmail page using jslint.
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/search1%20(1).png?raw=true)
 
+Img17: code quality analysis for youtube search js page using jslint.
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/search2%20(2).png?raw=true)
 
+img 18:function report for search js page using jslint.
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/translate%20(1).png?raw=true)
 
+img 19:code quality analysis for translate js page using jslint.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/translate%20(2).png?raw=true)
+
+img 20:function report for translate page using jslint.
 
 
 
