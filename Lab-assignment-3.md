@@ -4,6 +4,9 @@ welcome to lab assignment 3 page!!
 
 User Interface are displayed in Wireframes. The tool used for creating Wireframes is creately.com. The website consists of Login page where two OAuth are created to Sign In into the account. The user can simply create account by sign in(Registering) and Sign Up. 
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%203/documentation/wireframe%20LoginPage.png?raw=true)
+
+
 **TASK 2: Create OAuth Login and Registration**
 
 Login Page:
