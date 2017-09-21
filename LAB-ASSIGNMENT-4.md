@@ -20,8 +20,7 @@ Fig 2: Wireframe for Registration page of the Android app using creatley app
 Wireframe for dictionary main and home page:
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/Dictionary%20page.png?raw=true)
-![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/Dictionary%20page.png?raw=true)
- 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/Dictionary%20main%20page.png?raw=true)
 Fig 3,4 Wireframes for dictionary page using creatley app
 
 **TASK 2:Create an Android App that uses any API of choice**
@@ -54,6 +53,33 @@ in the case if we donot register first and then we directly sign in then is show
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/valid%20username.png?raw=true)
 
+and finally we can enter into our page using sig up and after through sign in.
+ 
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/sign%20up.png?raw=true)
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/sign%20in%20account.png?raw=true)
+
+**TASK 3: BY USING OAUTH LOGIN **
+we can sign in by using the google mail sign in directly without registering and creating account so it is the process for an user if they have an google mail account.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/sign%20in%20account.png?raw=true)
+
+after logging in through our gmail account we directly goes to the dictionary page and there we can find the meaning of the word correctly and we can also find the parts of speech.
+I have created an API from this page "A Free online talking Dictionary of English pronunciation" and that API i have installed in the code and through that i can build an dictionary app.
+
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/word.png?raw=true)
+
+FIG : searching the meaning of the word  and the parts of speech.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/word%20search.png?raw=true)
+
+Fig  :Showing the meaning of the word and its part of speech.
+
+Oauth key generation page:
+
+I have generated key by using this page and entered through google mail sign in and the code and key for it are in these screen shot.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/Google%20G_SIGN%20IN%20Key.png?raw=true)
 
 
 
