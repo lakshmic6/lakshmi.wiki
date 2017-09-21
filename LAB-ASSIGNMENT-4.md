@@ -61,7 +61,7 @@ in the case if we don't register first and then we directly sign in then is show
 
 Fig 10:Invalid user name and password page without creating account if we sign in the above one displays.
 
-and finally we can enter into our page using sig up and after through sign in.
+and finally we can enter into our page using sign up and after through sign in.
  
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/sign%20up.png?raw=true)
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/sign%20in%20account.png?raw=true)
@@ -69,14 +69,14 @@ and finally we can enter into our page using sig up and after through sign in.
 Fig 11: Sign in page 
 
 **TASK 3: BY USING OAUTH LOGIN **
-we can sign in by using the google mail sign in directly without registering and creating account so it is the process for an user if they have an google mail account.
+we can sign in by using the google mail sign in directly without registering and creating account so it is the easy process for an user if they have an google mail account they can easily login.
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/sign%20in%20account.png?raw=true)
 
 Fig 12: using gmail google account we can directly enter into the dictionary page.
 
 after logging in through our gmail account we directly goes to the dictionary page and there we can find the meaning of the word correctly and we can also find the parts of speech.
-I have created an API from this page "A Free online talking Dictionary of English pronunciation" and that API i have installed in the code and through that i can build an dictionary app.
+I have created an API from this page "A Free online talking Dictionary of English pronunciation" and that API i have installed in the code and through that we can generate an dictionary app.
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%204/documentation/word.png?raw=true)
 
