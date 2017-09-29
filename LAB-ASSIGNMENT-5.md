@@ -35,6 +35,8 @@ and finally these item is searched near by store which it is find there we have 
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/near%20by%20store.jpeg?raw=true)
 
+![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/showing%20near%20by%20stores.jpeg?raw=true)
+
 ![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/store%20location.jpeg?raw=true)
 
 Reference:
