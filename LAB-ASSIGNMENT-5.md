@@ -21,6 +21,26 @@ The home page consists of an image that is selected from the gallery of my phone
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/gallery%20img%202.jpeg?raw=true)
 
+when the image is selected from the mobile then it shows in the below manner
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/capture%20img.png?raw=true)
+
+and next then by using the CLARIFY API i have find the details of image.
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/details%20abt%20img.png?raw=true)
+
+**TASK 3: FINDING THE ITEM NEAR BY STORE LOCATION**
+ 
+and finally these item is searched near by store which it is find there we have used location and latitude API and then store API
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/near%20by%20store.jpeg?raw=true)
+
+![](https://github.com/lakshmic6/lakshmi/blob/master/lab%20assignment%205/destination/store%20location.jpeg?raw=true)
+
+Reference:
+
+https://github.com/Clarifai/clarifai-android-starter
+
 
 
 
