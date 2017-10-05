@@ -50,7 +50,8 @@ not possible to upload image because image size is too large.
 Face detection web page
 Bar code image web page
 
-please go through the source file in lab assignment 6 to find the images of the web pages.I tried to upload them but is is not displaying because the image size is large, i tried to make it small but it is not possible to upload.
+please go through the destination  file in lab assignment 6 to find the images of the web pages.I tried to upload them but is is not displaying because the image size is large, i tried to make it small but it is not possible to upload. 
+please,go through this link to find web page images.
 
 https://github.com/lakshmic6/lakshmi/tree/master/Lab%20assignment%206/documentation
 
