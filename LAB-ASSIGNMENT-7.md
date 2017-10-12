@@ -104,6 +104,9 @@ Mobile Application is created for the Ionic Framework Application. The screensho
 
 **REFERENCES**
 Google Places
+
 Google Maps
+
 Google Location Co-ordinates Docs
+
 Ionic Frame Work Docs
