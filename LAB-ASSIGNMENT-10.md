@@ -65,6 +65,10 @@ Heroku deployment images:
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%2010/documentation/3.Library.png?raw=true)
 
+**REFERNCES:**
+
+I have taken the reference of class tutorial and code and modified it for these assignment.
+and also my lab assignment 8 as the refernce.
 
 
 
