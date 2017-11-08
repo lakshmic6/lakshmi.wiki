@@ -53,9 +53,7 @@ Commant prompt steps for heroku:
 
 ![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%2010/documentation/cm2.JPG?raw=true)
 
-![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%2010/documentation/cm3.JPG?raw=true)
 
-![](https://github.com/lakshmic6/lakshmi/blob/master/Lab%20assignment%2010/documentation/details.png?raw=true)
 
 Heroku deployment images:
 
