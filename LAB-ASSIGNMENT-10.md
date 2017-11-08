@@ -11,9 +11,6 @@ The main aim of these assignment is to
 I have used Google's Knowledge Graph Search API to display the list of all entities as matched and specified in the search key by the user.
 https://developers.google.com/knowledge-graph/
 
-To develop asynchronous communication between client and server and to exchange the data between client and Google's Graph Search API, I have used OkHttp library.
-http://square.github.io/okhttp/
-
 
 ### **ANDROID WEAR APPLICATION:**
 
